@@ -1,0 +1,12 @@
+# Steps
+- Preprocess: <Manual-Clean | **Tokenizer-Normalize**>
+- Normalization: <lowercase | **cased**>
+- Tokenize: <Regex | **NLTK | spaCy | WordPiece | BPE | SentencePiece**>
+- Stopwords: <remove | **keep**>
+- Morphology: <Stemming | **Lemmatization | none**>
+- Features: <BoW | **TF-IDF | Word2Vec | GloVe | Doc2Vec | Transformer-Emb | RNN-Emb**>
+- Model: <NB | **SVM | RF | LR | LSTM | BiLSTM | BERT | RoBERTa | DistilBERT | GPT-Emb-Cls**>
+- Hyperparams: grid or defaults noted
+- Train + Log
+- Evaluate
+- Error analysis
